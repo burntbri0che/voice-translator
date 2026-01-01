@@ -1,0 +1,133 @@
+.translation-list {
+  max-width: 800px;
+  margin: 2rem auto;
+}
+
+.translation-list h2 {
+  color: #333;
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.translation-list.empty {
+  text-align: center;
+  padding: 3rem 2rem;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.translation-list.empty p {
+  color: #666;
+  font-size: 1.1rem;
+}
+
+.translations-container {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.translation-item {
+  background: white;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s, box-shadow 0.2s;
+  animation: slideIn 0.3s ease-out;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.translation-item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.translation-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 2px solid #f0f0f0;
+}
+
+.language-badge {
+  background: #007bff;
+  color: white;
+  padding: 0.25rem 0.75rem;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.timestamp {
+  color: #999;
+  font-size: 0.85rem;
+}
+
+.translation-content {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  gap: 1rem;
+  align-items: center;
+}
+
+@media (max-width: 768px) {
+  .translation-content {
+    grid-template-columns: 1fr;
+    gap: 0.5rem;
+  }
+
+  .arrow {
+    display: none;
+  }
+}
+
+.original,
+.translated {
+  display: flex;
+  flex-direction: column;
+}
+
+.original label,
+.translated label {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  margin-bottom: 0.5rem;
+}
+
+.original label {
+  color: #666;
+}
+
+.translated label {
+  color: #28a745;
+}
+
+.original p,
+.translated p {
+  margin: 0;
+  font-size: 1rem;
+  color: #333;
+  line-height: 1.5;
+}
+
+.arrow {
+  font-size: 1.5rem;
+  color: #007bff;
+  font-weight: bold;
+}
